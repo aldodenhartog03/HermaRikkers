@@ -737,7 +737,7 @@ h1, h2, h3, h4, h5, h6, figure {
   position: absolute;
   z-index: 1901;
   width: 270px;
-  background: black;
+  background: white;
   top: 0;
   right: 0;
   top: 0;
@@ -767,10 +767,10 @@ h1, h2, h3, h4, h5, h6, figure {
   transform: translateX(0px);
 }
 #fh5co-offcanvas a {
-  color: rgba(255, 255, 255, 0.5);
+  color: black;
 }
 #fh5co-offcanvas a:hover {
-  color: rgba(255, 255, 255, 0.8);
+  color: grey;
 }
 #fh5co-offcanvas .fh5co-social {
   margin-top: 20px;
