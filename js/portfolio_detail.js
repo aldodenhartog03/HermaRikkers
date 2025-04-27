@@ -15,6 +15,10 @@ const items = await getItems();
 let params = new URLSearchParams(location.search);
 let itemId = params.get('id');
 
+if(itemId == null){
+    itemId = 1;
+}
+
 let item = items.find(obj => obj.id == itemId);
 
 const titleElement = document.getElementById('item-title');
