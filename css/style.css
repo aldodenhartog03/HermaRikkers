@@ -460,12 +460,17 @@ h1, h2, h3, h4, h5, h6, figure {
   background-position: center center;
   background-repeat: no-repeat;
   position: relative;
-  height: 300px;
   margin-bottom: 20px;
   -webkit-transition: 0.3s;
   -o-transition: 0.3s;
   transition: 0.3s;
 }
+@media screen and (min-width: 769px) {
+   .work .work-grid {
+     height: 300px;
+  }
+}
+
 .work .work-grid .inner {
   display: table;
   height: 300px;
@@ -477,15 +482,32 @@ h1, h2, h3, h4, h5, h6, figure {
   transition: 0.3s;
 }
 @media screen and (max-width: 768px) {
+  #work-container > [class*="col-"] {
+    padding-left: 7px;
+    padding-right: 7px;
+  }
+  .work .work-grid {
+    display: flex;
+    align-items: flex-end;
+    height: 150px;
+    margin-bottom: 10px;
+  }
   .work .work-grid .inner {
     opacity: 1;
     background: rgba(237, 235, 232, 0.7);
+    height: fit-content;
+  }
+  .work .work-grid .inner .desc h3 {
+    margin-bottom: 0 !important;
+  }
+  .work .work-grid .inner .desc span {
+    display: none;
   }
 }
 .work .work-grid .inner .desc {
   display: table-cell;
   vertical-align: middle;
-  padding: 40px;
+  /* padding: 40px; */
 }
 .work .work-grid .inner .desc h3 {
   font-size: 14px;
