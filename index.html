@@ -42,6 +42,8 @@
 	<!-- Theme style  -->
 	<link rel="stylesheet" href="css/style.css">
 
+	<link rel="stylesheet" href="css/hero.css">
+
 	<!-- Modernizr JS -->
 	<script src="js/modernizr-2.6.2.min.js"></script>
 	<!-- FOR IE9 below -->
@@ -56,7 +58,7 @@
 	
 	<div id="page">
 	<nav class="fh5co-nav" role="navigation">
-		<div class="container">
+		<div class="container" style="display: flex; align-items: center;">
 			<div class="fh5co-top-logo">
 				<div id="fh5co-logo"><a href="index.html" style="white-space: nowrap;">Herma Rikkers</a></div>
 			</div>
@@ -81,15 +83,21 @@
 			</div> -->
 		</div>
 	</nav>
-	
+
+	<div class="row top-line" style="padding: 30px; background: wheat;">
+		<div class="intro" style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+			<div class="hero-text">
+				<h2 style="font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: bold; margin-bottom: 0;">Herma Rikkers</h2>
+				<h3 style="color: grey;"><i>Textiel Kunstenaar</i></h3>
+			</div>
+			<img class="hero-image" src="images/background.jpg" style="width: 40%;"/>
+		</div>
+		
+	</div>
+
 	<div id="fh5co-work">
 		<div class="container">
-			<div class="row top-line animate-box">
-				<div class="col-md-7 col-md-push-3 text-left intro">
-					<h2>Portfolio van Herma Rikkers</h2>
-				</div>
-				
-			</div>
+			
 			<div id="work-container" class="row">
 				<div class="col-xs-6 col-md-4 text-center animate-box">
 					<a class="work" href="portfolio_detail.html?id=1">
@@ -201,7 +209,8 @@
 			<div class="row">
 				<div class="col-md-8 col-md-offset-2">
 					<div class="author">
-						<div class="author-inner animate-box" style="background-image: url(images/IMG-20241106-WA0007.jpg);">
+						<div class="author-inner animate-box">
+							<img class="profile-image" src="images/IMG-20250428-WA0000.jpg"/>
 						</div>
 						<div class="desc animate-box">
 							<span>Kunstenaar met textiel</span>

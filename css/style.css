@@ -5,6 +5,19 @@
   font-weight: normal;
   font-style: normal;
 }
+
+.profile-image {
+  width: 100%; 
+  transform: translate(0, -10%);
+}
+
+@media screen and (max-width: 768px) {
+  .profile-image {
+    width: 80%;
+    transform: none;
+  }
+}
+
 /* =======================================================
 *
 * 	Template Style 
@@ -90,7 +103,7 @@ h1, h2, h3, h4, h5, h6, figure {
   top: 0;
   left: 0;
   right: 0;
-  padding: 25px 0;
+  padding: 20px 0;
   z-index: 1;
   background: #fff;
 }
@@ -114,12 +127,11 @@ h1, h2, h3, h4, h5, h6, figure {
   width: 20%;
 }
 .fh5co-nav #fh5co-logo {
-  font-size: 20px;
+  font-size: 30px;
   margin: 0;
   padding: 0;
-  text-transform: uppercase;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
   font-weight: bold;
-  font-family: "Montserrat", Arial, sans-serif;
 }
 .fh5co-nav .fh5co-social {
   margin: 3px 0 0 0;
@@ -452,9 +464,6 @@ h1, h2, h3, h4, h5, h6, figure {
   }
 }
 
-.work {
-  margin-bottom: 40px;
-}
 .work .work-grid {
   background-size: cover;
   background-position: center center;
@@ -464,16 +473,17 @@ h1, h2, h3, h4, h5, h6, figure {
   -webkit-transition: 0.3s;
   -o-transition: 0.3s;
   transition: 0.3s;
+  margin-bottom: 30px;
 }
 @media screen and (min-width: 769px) {
    .work .work-grid {
-     height: 300px;
+     aspect-ratio: 1/1;
   }
 }
 
 .work .work-grid .inner {
   display: table;
-  height: 300px;
+  height: 100%;
   width: 100.1%;
   opacity: 0;
   background: rgba(237, 235, 232, 0.9);
@@ -642,6 +652,10 @@ h1, h2, h3, h4, h5, h6, figure {
   .author .author-inner {
     width: 100%;
     margin-bottom: 40px;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+    height: fit-content;
   }
 }
 .author .desc {

@@ -1,0 +1,37 @@
+@keyframes showHeroImage {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    50% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: none;
+        opacity: 1;
+    }
+}
+
+@keyframes showHeroText {
+    0% {
+        opacity: 0;
+        transform: translateY(200%);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(200%);
+    }
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.hero-text {
+    animation: showHeroText 2.5s ease-in-out forwards !important;
+}
+
+.hero-image {
+    animation: showHeroImage 2.5s ease-in-out forwards;
+}
