@@ -22,12 +22,17 @@ if(itemId == null){
 let item = items.find(obj => obj.id == itemId);
 
 const titleElement = document.getElementById('item-title');
+const sizeElement = document.getElementById('item-size');
 const subtitleElement = document.getElementById('item-subtitle');
 const imageElement = document.getElementById('item-img');
 
 titleElement.innerHTML = item.title;
 subtitleElement.innerHTML = item.subtitle;
 imageElement.src = item.img;
+
+if(item.size){
+    sizeElement.innerHTML = "<p>Afmeting: "+ item.size +"</p>"
+}
 
 const nextButton = document.getElementById('next-button');
 const previousButton = document.getElementById('previous-button');

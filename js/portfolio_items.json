@@ -4,43 +4,50 @@
             "id" : 1,
             "title" : "Werk 1",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_1.jpg"
+            "img" : "images/stoeptegel_1.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 2,
             "title" : "Werk 2",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_2.jpg"
+            "img" : "images/stoeptegel_2.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 3,
             "title" : "Werk 3",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_3.jpg"
+            "img" : "images/stoeptegel_3.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 4,
             "title" : "Werk 4",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_4.jpg"
+            "img" : "images/stoeptegel_4.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 5,
             "title" : "Werk 5",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_5.jpg"
+            "img" : "images/stoeptegel_5.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 6,
             "title" : "Werk 6",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_6.jpg"
+            "img" : "images/stoeptegel_6.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 7,
             "title" : "Werk 7",
             "subtitle" : "Uit de serie: stoeptegels",
-            "img" : "images/stoeptegel_7.jpg"
+            "img" : "images/stoeptegel_7.jpg",
+            "size": "33cm x 33cm"
         },
         {
             "id" : 8,
@@ -58,31 +65,36 @@
             "id" : 10,
             "title" : "Werk 1",
             "subtitle" : "Uit de serie: tijdlijn",
-            "img" : "images/tijdlijn_1.jpg"
+            "img" : "images/tijdlijn_1.jpg",
+            "size": "38cm x 26cm"
         },
         {
             "id" : 11,
             "title" : "Werk 2",
             "subtitle" : "Uit de serie: tijdlijn",
-            "img" : "images/tijdlijn_2.jpg"
+            "img" : "images/tijdlijn_2.jpg",
+            "size": "38cm x 26cm"
         },
         {
             "id" : 12,
             "title" : "Werk 3",
             "subtitle" : "Uit de serie: tijdlijn",
-            "img" : "images/tijdlijn_3.jpg"
+            "img" : "images/tijdlijn_3.jpg",
+            "size": "38cm x 26cm"
         },
         {
             "id" : 13,
             "title" : "Werk 4",
             "subtitle" : "Uit de serie: tijdlijn",
-            "img" : "images/tijdlijn_4.jpg"
+            "img" : "images/tijdlijn_4.jpg",
+            "size": "38cm x 26cm"
         },
         {
             "id" : 14,
             "title" : "Werk 5",
             "subtitle" : "Uit de serie: tijdlijn",
-            "img" : "images/tijdlijn_5.jpg"
+            "img" : "images/tijdlijn_5.jpg",
+            "size": "50cm x 70cm"
         }
     ]
 }
