@@ -3,50 +3,86 @@
         {
             "id" : 1,
             "title" : "Werk 1",
-            "subtitle" : "Ondertitel",
-            "img" : "images/20250410_155544.jpg"
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_1.jpg"
         },
         {
             "id" : 2,
             "title" : "Werk 2",
-            "subtitle" : "Ondertitel",
-            "img" : "images/20250410_155557.jpg"
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_2.jpg"
         },
         {
             "id" : 3,
             "title" : "Werk 3",
-            "subtitle" : "Ondertitel",
-            "img" : "images/20250410_155606.jpg"
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_3.jpg"
         },
         {
             "id" : 4,
             "title" : "Werk 4",
-            "subtitle" : "Ondertitel",
-            "img" : "images/20250410_155621.jpg"
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_4.jpg"
         },
         {
             "id" : 5,
             "title" : "Werk 5",
-            "subtitle" : "Ondertitel",
-            "img" : "images/20250410_155632.jpg"
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_5.jpg"
         },
         {
             "id" : 6,
-            "title" : "Ikzelf",
-            "subtitle" : "Ondertitel",
-            "img" : "images/IMG-20241106-WA0007.jpg"
+            "title" : "Werk 6",
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_6.jpg"
         },
         {
             "id" : 7,
-            "title" : "Ben ik weer",
-            "subtitle" : "Ondertitel",
-            "img" : "images/IMG-20241106-WA0008.jpg"
+            "title" : "Werk 7",
+            "subtitle" : "Uit de serie: stoeptegels",
+            "img" : "images/stoeptegel_7.jpg"
         },
         {
             "id" : 8,
-            "title" : "Werk 8",
-            "subtitle" : "Ondertitel",
-            "img" : "images/img02.jpg"
+            "title" : "Ikzelf 1",
+            "subtitle" : "Zelfportret",
+            "img" : "images/IMG-20241106-WA0007.jpg"
+        },
+        {
+            "id" : 9,
+            "title" : "Ikzelf 2",
+            "subtitle" : "Zelfportret",
+            "img" : "images/IMG-20241106-WA0008.jpg"
+        },
+        {
+            "id" : 10,
+            "title" : "Werk 1",
+            "subtitle" : "Uit de serie: tijdlijn",
+            "img" : "images/tijdlijn_1.jpg"
+        },
+        {
+            "id" : 11,
+            "title" : "Werk 2",
+            "subtitle" : "Uit de serie: tijdlijn",
+            "img" : "images/tijdlijn_2.jpg"
+        },
+        {
+            "id" : 12,
+            "title" : "Werk 3",
+            "subtitle" : "Uit de serie: tijdlijn",
+            "img" : "images/tijdlijn_3.jpg"
+        },
+        {
+            "id" : 13,
+            "title" : "Werk 4",
+            "subtitle" : "Uit de serie: tijdlijn",
+            "img" : "images/tijdlijn_4.jpg"
+        },
+        {
+            "id" : 14,
+            "title" : "Werk 5",
+            "subtitle" : "Uit de serie: tijdlijn",
+            "img" : "images/tijdlijn_5.jpg"
         }
     ]
 }
