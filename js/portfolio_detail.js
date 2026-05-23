@@ -28,6 +28,7 @@ const imageElement = document.getElementById('item-img');
 
 titleElement.innerHTML = item.title;
 subtitleElement.innerHTML = item.subtitle;
+item.img = item.img.replace(/(\.[\w\d]+)$/, '_HIGH$1').replace("images/", "images/high/");
 imageElement.src = item.img;
 
 if(item.size){

@@ -1297,6 +1297,15 @@ blockquote .person cite {
   top: 3px;
 }
 
+@media (max-width: 768px) {
+  .portfolio-navigation {
+    position: fixed; 
+    bottom:0%;
+    width:100%; 
+    height: 15%;
+}
+}
+
 .role {
   margin-top: 2.5em;
   margin-bottom: 2.5em;
