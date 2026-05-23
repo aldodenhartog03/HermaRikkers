@@ -66,28 +66,28 @@
             "title" : "Werk 1",
             "subtitle" : "Uit de serie: tijdlijn",
             "img" : "images/tijdlijn_1.webp",
-            "size": "38cm x 26cm"
+            "size": "26cm x 38cm"
         },
         {
             "id" : 11,
             "title" : "Werk 2",
             "subtitle" : "Uit de serie: tijdlijn",
             "img" : "images/tijdlijn_2.webp",
-            "size": "38cm x 26cm"
+            "size": "26cm x 38cm"
         },
         {
             "id" : 12,
             "title" : "Werk 3",
             "subtitle" : "Uit de serie: tijdlijn",
             "img" : "images/tijdlijn_3.webp",
-            "size": "38cm x 26cm"
+            "size": "26cm x 38cm"
         },
         {
             "id" : 13,
             "title" : "Werk 4",
             "subtitle" : "Uit de serie: tijdlijn",
             "img" : "images/tijdlijn_4.webp",
-            "size": "38cm x 26cm"
+            "size": "26cm x 38cm"
         },
         {
             "id" : 14,
@@ -95,6 +95,61 @@
             "subtitle" : "Uit de serie: tijdlijn",
             "img" : "images/tijdlijn_5.webp",
             "size": "50cm x 70cm"
+        },
+        {
+            "id" : 15,
+            "title" : "Los werk 1",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_1.webp",
+            "size" : "25cm x 23cm"
+        },
+        {
+            "id" : 16,
+            "title" : "Los werk 2",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_2.webp",
+            "size" : "23cm x 21cm"
+        },
+        {
+            "id" : 17,
+            "title" : "Los werk 3",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_3.webp",
+            "size" : "26cm x 35cm"
+        },
+        {
+            "id" : 18,
+            "title" : "Los werk 4",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_4.webp",
+            "size" : "29cm x 35cm"
+        },
+        {
+            "id" : 19,
+            "title" : "Los werk 5",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_5.webp",
+            "size" : "34cm x 44cm"
+        },
+        {
+            "id" : 20,
+            "title" : "Los werk 6",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_6.webp"
+        },
+        {
+            "id" : 21,
+            "title" : "Los werk 7",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_7.webp",
+            "size" : "38cm x 38cm"
+        },
+        {
+            "id" : 22,
+            "title" : "Los werk 8",
+            "subtitle" : "Een losstaand kunstwerk",
+            "img" : "images/loswerk_8.webp",
+            "size" : "9cm x 20cm"
         }
     ]
 }

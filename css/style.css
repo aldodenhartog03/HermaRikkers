@@ -1326,4 +1326,35 @@ blockquote .person cite {
   margin: 0 0 5px 0;
 }
 
+.thick {
+  height: 1px;
+  background-color: gray;
+  opacity: 0.3;
+}
+
+.hero {
+	height: 370px;
+  background-size: cover;
+  background-position: center;
+}
+
+.paddingset {
+  padding-top: 3em;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 170px;
+    margin: 0 3em;
+  }
+
+  .top-line {
+    padding-bottom: 5em;
+  }
+
+  .paddingset {
+    padding-top: 1em;
+  }
+}
+
 /*# sourceMappingURL=style.css.map */
